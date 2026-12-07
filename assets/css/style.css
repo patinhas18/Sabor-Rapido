@@ -1,0 +1,17 @@
+/* FICHEIRO: assets/css/style.css — estilos próprios por cima do Bootstrap 5
+ * (.hero = faixa de apresentação, .kanban-col = colunas do painel do funcionário,
+ *  .timeline = linha do tempo do pedido, .prato-img = imagem dos pratos) */
+body { background: #f8f6f2; }
+.prato-img { height: 170px; object-fit: cover; width: 100%; }
+.placeholder-img { display: flex; align-items: center; justify-content: center; font-size: 3rem; background: #efe7da; }
+.promo-tag { position: absolute; top: 10px; left: 10px; z-index: 2; font-size: .85rem; }
+.hero { background: linear-gradient(135deg, #3b2a1a, #8a4b14); color: #fff; border-radius: 1rem; }
+.kanban-col { background: #fff; border-radius: .75rem; padding: 1rem; min-height: 300px; }
+.timeline { list-style: none; padding-left: 0; }
+.timeline li { padding: .4rem 0 .4rem 2rem; position: relative; color: #888; }
+.timeline li::before { content: '○'; position: absolute; left: 0; }
+.timeline li.feito { color: #198754; }
+.timeline li.feito::before { content: '✔'; }
+.timeline li.atual { font-weight: bold; color: #0d6efd; }
+.timeline li.atual::before { content: '●'; }
+.stat-card .display-6 { font-weight: 700; }
